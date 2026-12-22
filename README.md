@@ -4,7 +4,7 @@
 | Máy | Tải về |
 |---|---|
 | Windows | [DangVideoTikTok-Windows.exe](https://github.com/oopwrong/dang-video-tiktok-app/releases/latest/download/DangVideoTikTok-Windows.exe) |
-| Mac chip Apple (M1 trở lên) | v1.3 đang build. Tạm thời: [bản v1.1](https://github.com/oopwrong/dang-video-tiktok-app/releases/download/v1.1/DangVideoTikTok-Mac-AppleSilicon.zip) |
+| Mac chip Apple (M1 trở lên) | [DangVideoTikTok-Mac-AppleSilicon.zip](https://github.com/oopwrong/dang-video-tiktok-app/releases/latest/download/DangVideoTikTok-Mac-AppleSilicon.zip) |
 | Mac Intel | [DangVideoTikTok-Mac-Intel.zip](https://github.com/oopwrong/dang-video-tiktok-app/releases/latest/download/DangVideoTikTok-Mac-Intel.zip) |
 
 - **Windows:** `DangVideoTikTok-Windows.exe`, bấm đúp là chạy, không cần cài Python.
