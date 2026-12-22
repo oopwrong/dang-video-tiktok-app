@@ -41,9 +41,10 @@ Cài đặt, lịch sử đăng và ảnh lỗi nằm trong thư mục `DangVide
 - Tài khoản marketing của shop chỉ gắn được sản phẩm của chính shop đó.
 
 ## Tool tự lo
-- Giữ màn hình sáng khi chạy, xong trả lại cài đặt cũ. Máy đang khóa thì chờ m mở, tool không vượt khóa.
+- Giữ màn hình sáng và tạm tắt thông báo nổi khi chạy, xong trả lại cài đặt cũ. Máy đang khóa thì chờ m mở, tool không vượt khóa.
 - Chọn "Chỉ mình tôi" để đăng thử; các video này không tính là đã đăng, vẫn đăng công khai lại được.
 - Sai tài khoản, không thấy sản phẩm, hoặc không gắn được giỏ thì không đăng.
 - Video đã bấm Đăng công khai được ghi vào sổ `da_dang.json` và không đăng lại lên cùng tài khoản. `lich_su.csv` chỉ để xem.
+  Video "Cần kiểm tra" mà chắc chắn chưa lên, muốn đăng lại thì đổi tên file rồi chạy.
 - 3 video liền bị lỗi thì tool dừng cả lượt.
 - Bị lỗi thì lưu ảnh màn hình vào `debug/`.
