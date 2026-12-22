@@ -4,7 +4,7 @@
 | Máy | Tải về |
 |---|---|
 | Windows | [DangVideoTikTok-Windows.exe](https://github.com/oopwrong/dang-video-tiktok-app/releases/latest/download/DangVideoTikTok-Windows.exe) |
-| Mac chip Apple (M1 trở lên) | [DangVideoTikTok-Mac-AppleSilicon.zip](https://github.com/oopwrong/dang-video-tiktok-app/releases/latest/download/DangVideoTikTok-Mac-AppleSilicon.zip) |
+| Mac chip Apple (M1 trở lên) | v1.3 đang build. Tạm thời: [bản v1.1](https://github.com/oopwrong/dang-video-tiktok-app/releases/download/v1.1/DangVideoTikTok-Mac-AppleSilicon.zip) |
 | Mac Intel | [DangVideoTikTok-Mac-Intel.zip](https://github.com/oopwrong/dang-video-tiktok-app/releases/latest/download/DangVideoTikTok-Mac-Intel.zip) |
 
 - **Windows:** `DangVideoTikTok-Windows.exe`, bấm đúp là chạy, không cần cài Python.
@@ -24,7 +24,7 @@ Cài đặt, lịch sử đăng và ảnh lỗi nằm trong thư mục `DangVide
 
 ## Mỗi lần chạy
 1. Mở khóa điện thoại, mở đúng tài khoản TikTok.
-2. Chọn folder video, điền tài khoản @.
+2. Bấm Chọn folder để lấy cả folder, hoặc Chọn video để lấy từng file. Điền tài khoản @.
 3. Điền Caption, Sản phẩm, Tên giỏ hàng, mỗi dòng 1 mục. Tool lấy ngẫu nhiên, dùng hết danh sách mới lặp lại.
    Nhiều sản phẩm khác loại thì ghi tên giỏ riêng ngay ở tab Sản phẩm để không bị lệch:
    `1234567890123456789 | Áo tay dài xinh | Áo thun tôn dáng`
