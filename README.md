@@ -37,12 +37,13 @@ Cài đặt, lịch sử đăng và ảnh lỗi nằm trong thư mục `DangVide
   Nhãn khuyến mãi như `[DEAL MỞ BÁN]` thì bỏ qua được. Hai sản phẩm trùng 30 ký tự đầu thì tool không phân biệt được.
 - Tên giỏ hàng: tối đa 30 ký tự, không emoji (tool tự bỏ). Dưới 20 ký tự hiển thị đẹp hơn.
 - Nhạc: video có gắn giỏ mà dùng nhạc chưa cấp phép thương mại thì TikTok cảnh báo, có thể bị tắt tiếng.
-  Tool mặc định bỏ qua video đó; muốn đăng luôn thì tick "Đăng cả khi nhạc bị cảnh báo".
+  Tool mặc định bỏ qua video đó; muốn đăng luôn thì tick "Bỏ qua cảnh báo nhạc".
 - Tài khoản marketing của shop chỉ gắn được sản phẩm của chính shop đó.
 
 ## Tool tự lo
 - Giữ màn hình sáng khi chạy, xong trả lại cài đặt cũ. Máy đang khóa thì chờ m mở, tool không vượt khóa.
 - Chọn "Chỉ mình tôi" để đăng thử; các video này không tính là đã đăng, vẫn đăng công khai lại được.
 - Sai tài khoản, không thấy sản phẩm, hoặc không gắn được giỏ thì không đăng.
-- Video đã bấm Đăng được ghi vào `lich_su.csv` và không đăng lại lên cùng tài khoản.
+- Video đã bấm Đăng công khai được ghi vào sổ `da_dang.json` và không đăng lại lên cùng tài khoản. `lich_su.csv` chỉ để xem.
+- 3 video liền bị lỗi thì tool dừng cả lượt.
 - Bị lỗi thì lưu ảnh màn hình vào `debug/`.
