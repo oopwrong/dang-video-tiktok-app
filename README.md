@@ -20,7 +20,7 @@ Cài đặt, lịch sử đăng và ảnh lỗi nằm trong thư mục `DangVide
 2. Trong app bấm **Ghép nối máy** để hiện mã QR.
 3. Trên điện thoại vào Tùy chọn nhà phát triển > Gỡ lỗi không dây > Ghép nối thiết bị bằng mã QR rồi quét. Mỗi máy chỉ làm 1 lần.
    Không quét được thì dùng tab **Nhập mã 6 số**: app tự điền địa chỉ, chỉ cần gõ 6 số.
-4. Nếu "Thêm liên kết" bị mờ: trên điện thoại vào Hồ sơ > tab giỏ hàng > TikTok Shop cho nhà sáng tạo > Tạo ngay,
+4. Nếu "Liên kết" (có máy ghi "Thêm liên kết") bị mờ: trên điện thoại vào Hồ sơ > tab giỏ hàng > TikTok Shop cho nhà sáng tạo > Tạo ngay,
    thêm thử 1 sản phẩm (không cần đăng).
 
 ## Mỗi lần chạy
@@ -36,6 +36,7 @@ Cài đặt, lịch sử đăng và ảnh lỗi nằm trong thư mục `DangVide
 - Sản phẩm: nên nhập ID (Seller Center > Sản phẩm, dãy số dưới tên) hoặc link có chứa ID, vì shop đổi tên thì ID vẫn đúng.
   Nhập tên cũng được: gõ đúng phần đầu của tên trên TikTok, combo thì gõ cả `[COMBO 2]`.
   Nhãn khuyến mãi như `[DEAL MỞ BÁN]` thì bỏ qua được. Hai sản phẩm trùng 30 ký tự đầu thì tool không phân biệt được.
+- Caption: tối đa 5 hashtag, nhiều hơn thì tool giữ 5 cái đầu.
 - Tên giỏ hàng: tối đa 30 ký tự, không emoji (tool tự bỏ). Dưới 20 ký tự hiển thị đẹp hơn.
 - Nhạc: video có gắn giỏ mà dùng nhạc chưa cấp phép thương mại thì TikTok cảnh báo, có thể bị tắt tiếng.
   Tool mặc định bỏ qua video đó; muốn đăng luôn thì tick "Bỏ qua cảnh báo nhạc".
